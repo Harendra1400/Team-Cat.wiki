@@ -12,11 +12,12 @@ A game that teaches kids the mathematical idea of adding operations is called Ma
 
 **More Information:**
 
-Source code:https://github.com/Harendra1400/Team-Cat
+**Source code:**https://github.com/Harendra1400/Team-Cat
 
-Author: Harendra Gundi
+**Author:** Harendra Gundi
 
 **Software used:**
 
 **Unity:** version 2022.3.9f1
+
 **Platforms:** Amazon app store
