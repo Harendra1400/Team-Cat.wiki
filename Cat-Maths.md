@@ -21,3 +21,17 @@ A game that teaches kids the mathematical idea of adding operations is called Ma
 **Unity:** version 2022.3.9f1
 
 **Platforms:** Amazon app store
+
+UML diagrams:
+
+uml use case 
+
+<img width="806" alt="uml usecase" src="https://github.com/Harendra1400/Team-Cat/assets/88358115/eefdb1ab-923d-45c9-bf68-a6f17e0003a4">
+
+uml class diagram
+![Class uml diagram](https://github.com/Harendra1400/Team-Cat/assets/88358115/7c94cda7-18bb-4ec3-aeb9-b5d24c4b9248)
+
+
+uml sequence diagram 
+
+<img width="806" alt="Sequence UML" src="https://github.com/Harendra1400/Team-Cat/assets/88358115/fea19fbd-7a0e-42b3-a7b9-be791e610341">
